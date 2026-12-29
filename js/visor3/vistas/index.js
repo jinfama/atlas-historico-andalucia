@@ -1,0 +1,1 @@
+import"./lineas.js";import"./tabla.js";import"./ranking.js";import"./franjas.js";import"./climograma.js";import"./distribucion.js";

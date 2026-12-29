@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<title>Atlas Histórico de Andalucía</title>
+<link rel="canonical" href="https://jinfama.github.io/atlas-historico-andalucia/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Atlas Histórico de Andalucía">
+<meta property="og:title" content="Atlas Histórico de Andalucía">
+<meta property="og:url" content="https://jinfama.github.io/atlas-historico-andalucia/">
+<meta property="og:image" content="https://jinfama.github.io/atlas-historico-andalucia/img/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mapa en relieve de Andalucía con sus ocho capitales">
+<meta property="og:description" content="Atlas Histórico de Andalucía: pueblos, ciudades y paisajes de Andalucía a través del tiempo.">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="description" content="Atlas Histórico de Andalucía: pueblos, ciudades y paisajes de Andalucía a través del tiempo.">
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0b0d; overflow: hidden; }
+  #portada { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; background: #0f1714; }
+</style>
+</head>
+<body>
+<noscript><p style="position:relative;z-index:1;margin:0;padding:24px;color:#fff;background:#0f3b2c;font:600 18px/1.5 system-ui,sans-serif">Atlas Histórico de Andalucía. La portada y el visor necesitan JavaScript. Sin él se pueden leer <a style="color:#7fd3a3" href="info.html">Info</a> y <a style="color:#7fd3a3" href="equipo.html">Equipo</a>.</p></noscript>
+<iframe id="portada" title="Portada del atlas" src="about:blank"></iframe>
+<script>(function(){var PORTADAS={f:"En relieve"};var POR_DEFECTO="f";var FONDOS={c:"#fff",e:"#fff",f:"#0f3b2c"};var frame=document.getElementById("portada");var p=new URLSearchParams(location.search).get("p");if(!PORTADAS[p])p=POR_DEFECTO;frame.style.background=FONDOS[p]||"";frame.setAttribute("src","portadas/"+p+"/index.html");document.title=p===POR_DEFECTO?"Atlas Histórico de Andalucía":"Atlas Histórico de Andalucía · "+PORTADAS[p]})();</script>
+</body>
+</html>

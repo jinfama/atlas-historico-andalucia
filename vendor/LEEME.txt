@@ -1,0 +1,5 @@
+Código y tipografías de terceros que usa el Atlas, copiados sin cambios para que la web no dependa de otros servidores.
+Cada carpeta lleva su licencia. Huellas comprobadas con las del registro de npm el 22 de diciembre de 2026.
+
+d3 7.9.0 (ISC) · topojson-client 3.1.0 (ISC) · three 0.160.0 (MIT) · leaflet 1.9.4 (BSD-2-Clause)
+Syne e Instrument Sans, paquetes @fontsource-variable 5.3.1 (SIL OFL 1.1)
