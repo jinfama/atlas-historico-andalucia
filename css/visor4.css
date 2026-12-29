@@ -2603,3 +2603,17 @@ body.v4-sin-analisis-mun .ma-boton { display: none !important; }
   .v4 .l4--bajo { gap: 2px 12px; }
   .v4 .l4--bajo .l4-trazos, .v4 .l4--bajo .l4-extra { gap: 2px 12px; font-size: 11.5px; line-height: 1.35; }
 }
+
+
+.v4-equipo-movil { display: none; }
+@media (max-width: 759.98px), (orientation: landscape) and (max-height: 520px) and (max-width: 1099.98px) {
+  .v4 .v4-cab { column-gap: 3px; }
+  .v4 a.v4-info-movil:not(.v4-equipo-movil) { display: none; }   
+  .v4 .v4-equipo-movil { display: inline-flex; flex-direction: column; gap: 1px; order: 4; }
+  .v4 .v4-equipo-movil .i4 { width: 18px; height: 18px; }
+  .v4 .v4-equipo-movil__t { font: 700 10px/1 var(--v4-sans); letter-spacing: 0; }
+  body.v4[data-vista="lineas"] .v4-ley-bajo, .v4[data-vista="lineas"] .v4-ley-bajo { justify-self: end; margin: 0 8px 54px 0; }
+  .v4[data-vista="lineas"] .v4-ley-pil { height: 24px; padding: 0 9px; font-size: 11px; font-weight: 600; box-shadow: none; position: relative; }
+  .v4[data-vista="lineas"] .v4-ley-pil::before { content: ''; position: absolute; inset: -12px 0 0; }
+  .v4.v4-ley-abierta[data-vista="lineas"] .v4-ley-bajo > .l4 { left: auto; right: 0; bottom: 30px; width: min(calc(100vw - 16px), 420px); max-width: none; min-width: min(calc(100vw - 16px), 260px); }
+}

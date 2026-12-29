@@ -96,7 +96,7 @@ h1 span + span { margin-top: .08em; }
 button.bajar { background: none; border: 0; border-bottom: 2px solid var(--verde-andaluz); border-radius: 0; cursor: pointer; }
 .bajar:hover { border-bottom-color: #fff; }
 .bajar:focus-visible { outline: none; border-bottom-color: #fff; }
-.bajar-movil, .ayuda-movil { display: none; }
+.bajar-movil, .bajar-dos, .ayuda-movil { display: none; }
 .ayuda { margin: 0; font-size: 12px; font-weight: 600; color: var(--tenue); letter-spacing: .01em; text-align: right; max-width: 300px; }
 .ayuda .dedo { display: none; }
 @media (hover: none) { .ayuda .raton { display: none; } .ayuda .dedo { display: inline; } }
@@ -313,7 +313,8 @@ button.bajar { background: none; border: 0; border-bottom: 2px solid var(--verde
   .fecha { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
   .anio { font-size: 40px; }
   .extra, .nota { margin: 0 0 3px; }
-  .bajar-movil { display: block; grid-area: bajar; align-self: start; margin-top: 4px; font-size: 10.5px; letter-spacing: .1em; white-space: nowrap; }
+  .bajar-dos { grid-area: bajar; align-self: start; margin-top: 4px; display: flex; gap: 14px; }
+  .bajar-movil { display: block; font-size: 10.5px; letter-spacing: .1em; white-space: nowrap; }
   .fecha .nota { flex-basis: auto; }
   .marcas b { font-size: 10px; }
   .marcas b.op { display: none; }
