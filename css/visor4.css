@@ -882,6 +882,7 @@ body.v4-listo:not(.v4-der-abierta):not(.v4-movil) .v4-asa { display: inline-flex
   --a2-map-outline: #101010;
   --a2-ochre: #c27c0e;
   --a2-accent: #101010;
+  --v4-temperatura: #b8281c;
 }
 body.v4 { font-family: var(--v4-sans); font-size: 13.5px; }
 
@@ -2265,7 +2266,6 @@ body[data-vista="isotipo"] [data-accion="png"] { display: none !important; }
 .cp-k--fuente { background: none; border-left: 1.5px dashed #101010; border-right: 1.5px dashed #101010; }
 .cp-k--total { width: 18px; height: 0; background: none; border-top: 2px solid #101010; }
 .cp__nota { margin: 4px 0 0; font: 400 11.5px/1.35 var(--v4-sans); color: var(--v4-tinta-2); }
-body[data-vista="composicion"] [data-accion="png"] { display: none !important; }
 @media (max-width: 759.98px) { .cp { padding: 10px 12px 14px; } .cp__cab { padding-right: 0; padding-top: 34px; } .cp--multi .cp__paneles, .cp--8 .cp__paneles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 
